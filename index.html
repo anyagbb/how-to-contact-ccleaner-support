@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Primary SEO Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CCleaner Support Center | Official Help & Troubleshooting Guide</title>
+    <meta name="description" content="Get official CCleaner support, troubleshooting help, installation guides, and technical assistance. Find solutions for PC optimization, cleaning errors, and CCleaner Pro issues.">
+    <meta name="keywords" content="CCleaner support, CCleaner help, PC optimization support, cleaning software troubleshooting, CCleaner installation help, CCleaner Pro support, registry cleaner issues, computer cleanup assistance, CCleaner error fixes, technical support">
+    <meta name="author" content="CCleaner Support Team">
+    <meta name="msvalidate.01" content="D36FE74240543E4E36AC2FBA4385E977" />
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="CCleaner Support Center | Official Help & Troubleshooting Guide">
+    <meta property="og:description" content="Get official CCleaner support, troubleshooting help, installation guides, and technical assistance.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://support.ccleaner.com">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1563206767-5b18f218e8de?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CCleaner Support Center | Official Help & Troubleshooting Guide">
+    <meta name="twitter:description" content="Get official CCleaner support, troubleshooting help, installation guides, and technical assistance.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1563206767-5b18f218e8de?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+    
+    <!-- Additional SEO Meta Tags -->
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="language" content="English">
+    <meta name="revisit-after" content="7 days">
+    <link rel="canonical" href="https://support.ccleaner.com">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="https://www.ccleaner.com/sites/default/files/cc-favicon.ico">
+    
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-blue: #0066cc;
+            --secondary-blue: #004d99;
+            --accent-teal: #00ccb4;
+            --light-bg: #f8fafc;
+            --dark-text: #1e293b;
+            --medium-text: #475569;
+            --light-text: #64748b;
+            --border-color: #e2e8f0;
+            --success-green: #10b981;
+            --warning-orange: #f59e0b;
+            --error-red: #ef4444;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--dark-text);
+            background-color: var(--light-bg);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 0;
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .logo-icon {
+            color: var(--primary-blue);
+            font-size: 32px;
+        }
+        
+        .logo-text {
+            font-family: 'Source Sans Pro', sans-serif;
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--primary-blue);
+        }
+        
+        .logo-subtext {
+            font-size: 14px;
+            color: var(--light-text);
+            font-weight: 500;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: var(--medium-text);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: var(--primary-blue);
+        }
+        
+        .support-button {
+            background-color: var(--primary-blue);
+            color: white;
+            padding: 12px 28px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .support-button:hover {
+            background-color: var(--secondary-blue);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 102, 204, 0.2);
+        }
+        
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-blue) 100%);
+            color: white;
+            padding: 80px 0;
+            margin-bottom: 60px;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            text-align: center;
+            margin: 0 auto;
+        }
+        
+        .hero-title {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        
+        .search-container {
+            max-width: 600px;
+            margin: 40px auto 0;
+        }
+        
+        .search-box {
+            display: flex;
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .search-input {
+            flex: 1;
+            padding: 18px 20px;
+            border: none;
+            font-size: 16px;
+            outline: none;
+        }
+        
+        .search-button {
+            background-color: var(--accent-teal);
+            color: white;
+            border: none;
+            padding: 0 25px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+        
+        .search-button:hover {
+            background-color: #00b39d;
+        }
+        
+        /* Main Content */
+        .main-content {
+            padding: 40px 0;
+        }
+        
+        .section-title {
+            font-size: 2.2rem;
+            text-align: center;
+            margin-bottom: 50px;
+            color: var(--dark-text);
+        }
+        
+        /* Quick Help Section */
+        .quick-help-section {
+            margin-bottom: 80px;
+        }
+        
+        .help-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+        
+        .help-card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .help-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .card-icon {
+            font-size: 40px;
+            color: var(--primary-blue);
+            margin-bottom: 20px;
+        }
+        
+        .help-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: var(--dark-text);
+        }
+        
+        .help-card p {
+            color: var(--medium-text);
+            margin-bottom: 20px;
+        }
+        
+        .card-link {
+            color: var(--primary-blue);
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .card-link:hover {
+            text-decoration: underline;
+        }
+        
+        /* Support CTA */
+        .support-cta {
+            background-color: white;
+            border-radius: 12px;
+            padding: 50px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            margin-bottom: 80px;
+        }
+        
+        .support-cta h2 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+            color: var(--dark-text);
+        }
+        
+        .support-cta p {
+            font-size: 1.1rem;
+            color: var(--medium-text);
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+        
+        .cta-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background-color: var(--primary-blue);
+            color: white;
+            padding: 16px 40px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        
+        .cta-button:hover {
+            background-color: var(--secondary-blue);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 102, 204, 0.2);
+        }
+        
+        /* FAQ Section */
+        .faq-section {
+            margin-bottom: 80px;
+        }
+        
+        .faq-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            background-color: white;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+        }
+        
+        .faq-question {
+            padding: 20px 25px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+        }
+        
+        .faq-question:hover {
+            background-color: #f8fafc;
+        }
+        
+        .faq-answer {
+            padding: 0 25px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s, padding 0.3s;
+        }
+        
+        .faq-answer.active {
+            padding: 0 25px 25px;
+            max-height: 500px;
+        }
+        
+        .faq-toggle {
+            color: var(--primary-blue);
+            font-size: 20px;
+            transition: transform 0.3s;
+        }
+        
+        /* Contact Options */
+        .contact-section {
+            margin-bottom: 80px;
+        }
+        
+        .contact-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .contact-option {
+            background-color: white;
+            border-radius: 10px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .contact-icon {
+            font-size: 36px;
+            color: var(--primary-blue);
+            margin-bottom: 20px;
+        }
+        
+        .contact-option h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+        
+        .contact-option p {
+            color: var(--medium-text);
+            margin-bottom: 20px;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--dark-text);
+            color: white;
+            padding: 60px 0 30px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-column h3 {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            color: white;
+        }
+        
+        .footer-column ul {
+            list-style-type: none;
+        }
+        
+        .footer-column ul li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-column a {
+            color: #cbd5e1;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-column a:hover {
+            color: white;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #94a3b8;
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            
+            .header-container {
+                flex-direction: column;
+                gap: 20px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1rem;
+            }
+            
+            .section-title {
+                font-size: 1.8rem;
+            }
+            
+            .support-cta {
+                padding: 30px 20px;
+            }
+            
+            .help-cards, .contact-options {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+            
+            .hero-title {
+                font-size: 1.8rem;
+            }
+            
+            .cta-button {
+                padding: 14px 30px;
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-container">
+                <div class="logo-container">
+                    <i class="fas fa-broom logo-icon"></i>
+                    <div>
+                        <div class="logo-text">CCleaner</div>
+                        <div class="logo-subtext">Support Center</div>
+                    </div>
+                </div>
+                
+                <nav class="nav-links">
+                    <a href="#"><i class="fas fa-home"></i> Home</a>
+                    <a href="#help"><i class="fas fa-question-circle"></i> Quick Help</a>
+                    <a href="#faq"><i class="fas fa-list-alt"></i> FAQ</a>
+                    <a href="#contact"><i class="fas fa-phone-alt"></i> Contact</a>
+                    <a href="https://tek.chat" class="support-button">
+                        <i class="fas fa-headset"></i> Live Support
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">CCleaner Support Center</h1>
+                <p class="hero-subtitle">Find solutions, troubleshooting guides, and expert help for all CCleaner products. Get your PC optimization back on track.</p>
+                
+                <div class="search-container">
+                    <div class="search-box">
+                        <input type="text" class="search-input" placeholder="Search for help articles, error codes, or topics...">
+                        <button class="search-button">
+                            <i class="fas fa-search"></i> Search
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Quick Help Section -->
+            <section class="quick-help-section" id="help">
+                <h2 class="section-title">Quick Help Topics</h2>
+                <div class="help-cards">
+                    <div class="help-card">
+                        <div class="card-icon">
+                            <i class="fas fa-download"></i>
+                        </div>
+                        <h3>Installation & Setup</h3>
+                        <p>Step-by-step guides for installing CCleaner on Windows, Mac, and Android devices. Troubleshoot installation errors.</p>
+                        <a href="#" class="card-link">View Installation Guides <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <div class="help-card">
+                        <div class="card-icon">
+                            <i class="fas fa-exclamation-triangle"></i>
+                        </div>
+                        <h3>Common Errors & Fixes</h3>
+                        <p>Solutions for frequent CCleaner errors, crash reports, and performance issues. Resolve problems quickly.</p>
+                        <a href="#" class="card-link">View Error Solutions <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <div class="help-card">
+                        <div class="card-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h3>Optimization Settings</h3>
+                        <p>Learn how to configure CCleaner for maximum performance. Custom cleaning rules and optimization tips.</p>
+                        <a href="#" class="card-link">Optimization Guide <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <div class="help-card">
+                        <div class="card-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Privacy & Security</h3>
+                        <p>Secure your privacy with CCleaner settings. Learn about safe cleaning practices and data protection.</p>
+                        <a href="#" class="card-link">Privacy Guide <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <div class="help-card">
+                        <div class="card-icon">
+                            <i class="fas fa-credit-card"></i>
+                        </div>
+                        <h3>Subscription & Licensing</h3>
+                        <p>Manage your CCleaner Pro subscription, renew licenses, transfer activations, and billing support.</p>
+                        <a href="#" class="card-link">License Help <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <div class="help-card">
+                        <div class="card-icon">
+                            <i class="fas fa-sync-alt"></i>
+                        </div>
+                        <h3>Updates & Upgrades</h3>
+                        <p>Update to the latest CCleaner version. Learn about new features and upgrade from free to Pro.</p>
+                        <a href="#" class="card-link">Update Guide <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Support CTA -->
+            <section class="support-cta">
+                <h2>Need Immediate Assistance?</h2>
+                <p>Connect with our technical support team for personalized help with CCleaner installation, configuration, errors, and optimization issues. Our experts are ready to help you resolve any problems.</p>
+                <a href="https://tek.chat" class="cta-button" id="mainSupportButton">
+                    <i class="fas fa-comments"></i> Connect with Support Team
+                </a>
+                <p style="margin-top: 20px; font-size: 0.9rem; color: var(--light-text);">
+                    Average response time: <strong>Under 15 minutes</strong> during business hours
+                </p>
+            </section>
+
+            <!-- FAQ Section -->
+            <section class="faq-section" id="faq">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            How do I install CCleaner on my computer?
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Download the latest version from the official CCleaner website. Run the installer and follow the on-screen instructions. For detailed step-by-step guides with screenshots, visit our installation help section.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            Is CCleaner safe to use?
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes, CCleaner is safe when downloaded from the official website. It's used by millions worldwide and regularly audited for security. Always download from ccleaner.com to avoid counterfeit versions.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            How do I upgrade to CCleaner Pro?
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Click 'Upgrade to Pro' in the CCleaner interface or visit our website. Purchase a license, then enter the license key in CCleaner under Options > About > Upgrade to Professional.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            Why is CCleaner not cleaning certain files?
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Some files may be in use by running applications. Close browsers and applications before cleaning. Check your custom cleaning settings under Options > Custom Clean.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            How do I recover accidentally deleted files?
+                            <span class="faq-toggle">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p>CCleaner has a secure file deletion feature. If you've used standard cleaning, files may be recoverable with data recovery software. For secure deletion, recovery is unlikely. Always backup important files.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Options -->
+            <section class="contact-section" id="contact">
+                <h2 class="section-title">Contact Options</h2>
+                <div class="contact-options">
+                    <div class="contact-option">
+                        <div class="contact-icon">
+                            <i class="fas fa-comment-dots"></i>
+                        </div>
+                        <h3>Live Chat Support</h3>
+                        <p>Instant help from our technical team. Available during business hours for quick troubleshooting.</p>
+                        <a href="https://tek.chat" class="support-button">
+                            <i class="fas fa-comments"></i> Start Live Chat
+                        </a>
+                    </div>
+                    
+                    <div class="contact-option">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email Support</h3>
+                        <p>Send detailed descriptions of your issue. We'll respond within 24 hours with solutions.</p>
+                        <a href="mailto:support@ccleaner.com" class="support-button">
+                            <i class="fas fa-paper-plane"></i> Email Support
+                        </a>
+                    </div>
+                    
+                    <div class="contact-option">
+                        <div class="contact-icon">
+                            <i class="fas fa-book"></i>
+                        </div>
+                        <h3>Knowledge Base</h3>
+                        <p>Browse hundreds of detailed articles, tutorials, and troubleshooting guides.</p>
+                        <a href="#" class="support-button">
+                            <i class="fas fa-search"></i> Browse Articles
+                        </a>
+                    </div>
+                    
+                    <div class="contact-option">
+                        <div class="contact-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Community Forum</h3>
+                        <p>Connect with other CCleaner users. Share tips and get help from the community.</p>
+                        <a href="#" class="support-button">
+                            <i class="fas fa-user-friends"></i> Visit Forum
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>CCleaner Support</h3>
+                    <p>Official support center for CCleaner products. Get help with installation, troubleshooting, optimization, and licensing.</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#help"><i class="fas fa-question-circle"></i> Quick Help Topics</a></li>
+                        <li><a href="#faq"><i class="fas fa-list-alt"></i> FAQ</a></li>
+                        <li><a href="#contact"><i class="fas fa-phone-alt"></i> Contact Options</a></li>
+                        <li><a href="https://tek.chat"><i class="fas fa-headset"></i> Live Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Product Resources</h3>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-download"></i> Download CCleaner</a></li>
+                        <li><a href="#"><i class="fas fa-book"></i> User Manuals</a></li>
+                        <li><a href="#"><i class="fas fa-video"></i> Video Tutorials</a></li>
+                        <li><a href="#"><i class="fas fa-bullhorn"></i> What's New</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-info-circle"></i> About CCleaner</a></li>
+                        <li><a href="#"><i class="fas fa-shield-alt"></i> Privacy Policy</a></li>
+                        <li><a href="#"><i class="fas fa-file-contract"></i> Terms of Service</a></li>
+                        <li><a href="#"><i class="fas fa-cookie"></i> Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 CCleaner Support Center. CCleaner is a registered trademark of Piriform Ltd. All rights reserved.</p>
+                <p style="margin-top: 10px;">For official support, visit: <a href="https://tek.chat" style="color: var(--accent-teal);">tek.chat</a> | This is the official CCleaner support website.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ Toggle Functionality
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const answer = question.nextElementSibling;
+                const toggle = question.querySelector('.faq-toggle');
+                
+                // Toggle active class on answer
+                answer.classList.toggle('active');
+                
+                // Change toggle icon
+                if (answer.classList.contains('active')) {
+                    toggle.textContent = '−';
+                } else {
+                    toggle.textContent = '+';
+                }
+                
+                // Close other FAQ items (optional)
+                // document.querySelectorAll('.faq-answer').forEach(otherAnswer => {
+                //     if (otherAnswer !== answer && otherAnswer.classList.contains('active')) {
+                //         otherAnswer.classList.remove('active');
+                //         otherAnswer.previousElementSibling.querySelector('.faq-toggle').textContent = '+';
+                //     }
+                // });
+            });
+        });
+        
+        // Search functionality
+        const searchInput = document.querySelector('.search-input');
+        const searchButton = document.querySelector('.search-button');
+        
+        searchButton.addEventListener('click', () => {
+            const query = searchInput.value.trim();
+            if (query) {
+                alert(`Searching for: "${query}"\n\nIn a real implementation, this would search the knowledge base.`);
+                // In a real site, this would redirect to search results
+                // window.location.href = `/search?q=${encodeURIComponent(query)}`;
+            }
+        });
+        
+        searchInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                searchButton.click();
+            }
+        });
+        
+        // Support button click tracking
+        document.querySelectorAll('.support-button, .cta-button').forEach(button => {
+            if (button.href.includes('tek.chat')) {
+                button.addEventListener('click', () => {
+                    console.log('User clicked support button, redirecting to tek.chat');
+                    // In a real implementation, track this with analytics
+                    // ga('send', 'event', 'Support', 'Click', 'Live Support Button');
+                });
+            }
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Highlight current section in navigation on scroll
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('.nav-links a');
+            
+            let currentSection = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 120;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
+                    currentSection = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.style.color = '';
+                if (link.getAttribute('href') === `#${currentSection}`) {
+                    link.style.color = 'var(--primary-blue)';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
